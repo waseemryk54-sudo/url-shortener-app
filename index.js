@@ -9,7 +9,7 @@ app.post('/shorten', (req, res) => {
   const { longUrl } = req.body;
   const shortCode = Math.random().toString(36).substring(2, 8);
   urlDatabase[shortCode] = longUrl;
-  res.json({ shortUrl: `https://yourdomain.com/${shortCode}` });
+  res.json({ shortUrl: `https://url-shortener-app-production-5f7e34e4.up.railway.app/${shortCode}` });
 });
 
 app.get('/:code', (req, res) => {
